@@ -12,7 +12,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 ### 📂 Array
 - [ ] Two Sum
 - [ ] Best Time to Buy and Sell Stock
-- [x] [Contains Duplicate](./Java/Easy/217. Contains Duplicate/)
+- [x] [Contains Duplicate](./Java/Easy/Contains Duplicate/)
 - [ ] Product of Array Except Self
 - [ ] Maximum Subarray
 - [ ] Maximum Product Subarray
