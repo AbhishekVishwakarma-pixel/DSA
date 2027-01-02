@@ -1,6 +1,8 @@
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
-        // if(strs.length==0) return [[""]];
+        if (strs.length == 0) {
+            return new ArrayList<>();   // or return List.of();
+        }
         HashMap<String,List<String>> map=new HashMap<>();
         for(String s:strs){
            char[] chars =s.toCharArray();
